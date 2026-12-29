@@ -1,6 +1,6 @@
 {
-  "run_date_utc": "2026-12-28",
-  "generated_at_utc": "2026-12-28T23:54:09Z",
+  "run_date_utc": "2026-12-29",
+  "generated_at_utc": "2026-12-29T04:06:35Z",
   "benchmarks": [
     {
       "ticker": "SPY",
@@ -11,10 +11,10 @@
       "change_5d_pct": 1.54,
       "realized_vol_20d_pct": 20.54,
       "rsi_14": 59.48,
-      "nearest_expiration": "2026-12-29",
-      "put_call_vol_ratio": 0.679,
-      "put_call_oi_ratio": 0.753,
-      "atm_iv_pct": 8.03
+      "nearest_expiration": "2026-12-30",
+      "put_call_vol_ratio": 0.701,
+      "put_call_oi_ratio": 0.867,
+      "atm_iv_pct": 11.23
     },
     {
       "ticker": "QQQ",
@@ -25,10 +25,10 @@
       "change_5d_pct": 0.29,
       "realized_vol_20d_pct": 27.99,
       "rsi_14": 63.95,
-      "nearest_expiration": "2026-12-29",
-      "put_call_vol_ratio": 0.883,
-      "put_call_oi_ratio": 1.579,
-      "atm_iv_pct": 11.0
+      "nearest_expiration": "2026-12-30",
+      "put_call_vol_ratio": 1.219,
+      "put_call_oi_ratio": 1.307,
+      "atm_iv_pct": 16.47
     },
     {
       "ticker": "IWM",
@@ -39,10 +39,10 @@
       "change_5d_pct": 0.15,
       "realized_vol_20d_pct": 17.92,
       "rsi_14": 45.4,
-      "nearest_expiration": "2026-12-29",
-      "put_call_vol_ratio": 0.892,
-      "put_call_oi_ratio": 0.74,
-      "atm_iv_pct": 10.4
+      "nearest_expiration": "2026-12-30",
+      "put_call_vol_ratio": 0.728,
+      "put_call_oi_ratio": 0.993,
+      "atm_iv_pct": 14.16
     },
     {
       "ticker": "DIA",
