@@ -1,6 +1,6 @@
 {
-  "run_date_utc": "2027-01-01",
-  "generated_at_utc": "2027-01-01T21:25:31Z",
+  "run_date_utc": "2027-01-02",
+  "generated_at_utc": "2027-01-02T02:24:18Z",
   "benchmarks": [
     {
       "ticker": "SPY",
@@ -14,7 +14,7 @@
       "nearest_expiration": "2027-01-04",
       "put_call_vol_ratio": 1.168,
       "put_call_oi_ratio": 0.566,
-      "atm_iv_pct": 9.52
+      "atm_iv_pct": 11.0
     },
     {
       "ticker": "QQQ",
@@ -28,7 +28,7 @@
       "nearest_expiration": "2027-01-04",
       "put_call_vol_ratio": 0.975,
       "put_call_oi_ratio": 1.303,
-      "atm_iv_pct": 13.4
+      "atm_iv_pct": 15.48
     },
     {
       "ticker": "IWM",
@@ -42,7 +42,7 @@
       "nearest_expiration": "2027-01-04",
       "put_call_vol_ratio": 1.26,
       "put_call_oi_ratio": 0.962,
-      "atm_iv_pct": 10.54
+      "atm_iv_pct": 12.18
     },
     {
       "ticker": "DIA",
